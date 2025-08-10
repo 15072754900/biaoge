@@ -1,0 +1,6 @@
+- id: "work.created.success"
+  translation: "Work was successfully created."
+- id: "work.updated.success"
+  translation: "Work was successfully updated."
+- id: "work.destroyed.success"
+  translation: "Work was successfully destroyed."

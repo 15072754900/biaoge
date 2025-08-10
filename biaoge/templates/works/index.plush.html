@@ -1,0 +1,33 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Works</h3>
+  <div class="float-end">
+    <%= linkTo(newWorksPath(), {class: "btn btn-primary"}) { %>
+      Create New Work
+    <% } %>
+  </div>
+</div>
+
+<table class="table table-hover table-bordered">
+  <thead class="thead-light">
+    <th>Title</th><th>Description</th><th>Status</th><th>Priority</th>
+    <th>&nbsp;</th>
+  </thead>
+  <tbody>
+    <%= for (work) in works { %>
+      <tr>
+        <td class="align-middle"><%= work.Title %></td><td class="align-middle"><%= work.Description %></td><td class="align-middle"><%= work.Status %></td><td class="align-middle"><%= work.Priority %></td>
+        <td>
+          <div class="float-end">
+            <%= linkTo(workPath({ work_id: work.ID }), {class: "btn btn-info", body: "View"}) %>
+            <%= linkTo(editWorkPath({ work_id: work.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+            <%= linkTo(workPath({ work_id: work.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+          </div>
+        </td>
+      </tr>
+    <% } %>
+  </tbody>
+</table>
+
+<div class="text-center">
+  <%= paginator(pagination) %>
+</div>

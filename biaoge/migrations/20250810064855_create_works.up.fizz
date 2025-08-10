@@ -1,0 +1,9 @@
+create_table("works") {
+	t.Column("id", "uuid", {primary: true})
+	t.Column("title", "string", {})
+	t.Column("description", "string", {})
+	t.Column("status", "string", {})
+	t.Column("priority", "string", {})
+	t.Column("visible", "text", {null: true})
+	t.Timestamps()
+}

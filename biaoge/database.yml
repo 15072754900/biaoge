@@ -1,0 +1,12 @@
+---
+development:
+  dialect: "sqlite3"
+  database: C:\Users\25064\Desktop\xiangmu\biaoge_biaoge_development.sqlite
+
+test:
+  dialect: "sqlite3"
+  database: C:\Users\25064\Desktop\xiangmu\biaoge_biaoge_test.sqlite
+
+production:
+  dialect: "sqlite3"
+  database: C:\Users\25064\Desktop\xiangmu\biaoge_biaoge_production.sqlite

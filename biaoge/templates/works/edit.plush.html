@@ -1,0 +1,8 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Edit Work</h3>
+</div>
+
+<%= formFor(work, {action: workPath({ work_id: work.ID }), method: "PUT"}) { %>
+  <%= partial("form.html") %>
+  <%= linkTo(workPath({ work_id: work.ID }), {class: "btn btn-warning", "data-confirm": "Are you sure?", body: "Cancel"}) %>
+<% } %>

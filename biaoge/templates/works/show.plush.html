@@ -1,0 +1,52 @@
+<div class="py-4 mb-2">
+  <h3 class="d-inline-block">Work Details</h3>
+
+  <div class="float-end">
+    <%= linkTo(worksPath(), {class: "btn btn-info"}) { %>
+      Back to all Works
+    <% } %>
+    <%= linkTo(editWorkPath({ work_id: work.ID }), {class: "btn btn-warning", body: "Edit"}) %>
+    <%= linkTo(workPath({ work_id: work.ID }), {class: "btn btn-danger", "data-method": "DELETE", "data-confirm": "Are you sure?", body: "Destroy"}) %>
+  </div>
+</div>
+
+
+
+<ul class="list-group mb-2 ">
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Title</label>
+    <p class="d-inline-block"><%= work.Title %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Description</label>
+    <p class="d-inline-block"><%= work.Description %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Status</label>
+    <p class="d-inline-block"><%= work.Status %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Priority</label>
+    <p class="d-inline-block"><%= work.Priority %></p>
+  </li>
+
+
+
+  <li class="list-group-item pb-1">
+    <label class="small d-block">Visible</label>
+    <p class="d-inline-block"><%= work.Visible %></p>
+  </li>
+
+
+</ul>
